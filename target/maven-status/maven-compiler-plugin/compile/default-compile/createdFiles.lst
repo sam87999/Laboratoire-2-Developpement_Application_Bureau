@@ -1,0 +1,10 @@
+com\mongroupe\tracker\controller\MainController.class
+com\mongroupe\tracker\model\Contenu.class
+com\mongroupe\tracker\model\TypeContenu.class
+com\mongroupe\tracker\controller\FormController.class
+com\mongroupe\tracker\model\Genre.class
+com\mongroupe\tracker\model\StatutVisionnage.class
+com\mongroupe\tracker\MainApp.class
+com\mongroupe\tracker\util\Config.class
+com\mongroupe\tracker\service\ApiClient.class
+com\mongroupe\tracker\service\ApiService.class
